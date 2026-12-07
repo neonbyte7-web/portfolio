@@ -1,0 +1,4 @@
+# Deployment settings for "Deploy from a branch" (GitHub Pages).
+# This is a plain static site: index.html, project.html, resume.html and assets.
+exclude:
+  - .gitignore

@@ -1,0 +1,7 @@
+# Scratch output from the screenshot tools (docs/capture.mjs, docs/build-assets.mjs).
+docs/tmp-shots/
+
+# Private working notes: the project audit and capture scripts stay on this
+# machine only. The audit names credential files and tools found locally and
+# must not be published.
+docs/

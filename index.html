@@ -5,11 +5,13 @@
 <meta name="theme-color" content="#0a0a0a">
 <script>document.documentElement.classList.add("js")</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Daniel Nnadi | AI Automation & Full-Stack Developer</title>
-<meta name="description" content="Daniel Nnadi builds WhatsApp bots, AI workflows and web apps that remove repetitive work. Based in Nigeria, available for remote projects.">
+<title>Daniel Nnadi | AI Automation Engineer &amp; Full-Stack Developer</title>
+<meta name="description" content="Daniel Nnadi is an AI automation and full-stack developer in Nigeria. Case studies of WhatsApp and Telegram bots, AI tools and web apps he built and tested: Zilo PA, Lumen, AI Clipping Studio, ExamGenZHub, NadiAI.">
 <meta property="og:title" content="Daniel Nnadi | AI Automation & Full-Stack Developer">
-<meta property="og:description" content="WhatsApp bots, AI workflows and web apps that remove repetitive work.">
+<meta property="og:description" content="Real, tested software: WhatsApp and Telegram bots, AI tools and web apps, with screenshots of each one running.">
+<meta property="og:type" content="website">
 <meta property="og:image" content="assets/headshot.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0a0a'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='30' font-weight='700' fill='%23ff7a1a' text-anchor='middle'%3EDN%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
@@ -98,61 +100,46 @@ h1.hero-name{font-size:clamp(3rem,12vw,6.5rem);font-weight:800;line-height:.92;l
 .js .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s var(--ease),transform .7s var(--ease);transition-delay:var(--d,0s)}
 .js .reveal.in{opacity:1;transform:none}
 
-/* quick chat visual, now inside the work card */
-.card-media--phone{flex-direction:column;justify-content:center;padding:2rem 1rem 1.6rem;background:var(--surface-2)}
-.phone{width:min(300px,100%);margin-inline:auto;background:var(--bg);border:1px solid var(--line);border-radius:30px;padding:8px}
-.screen{background:var(--surface);border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
-.bar{background:var(--surface-2);color:var(--text);padding:.7rem .9rem;display:flex;align-items:center;gap:.65rem;font-size:.9rem;border-bottom:1px solid var(--line)}
-.bar img{width:32px;height:32px;border-radius:50%;object-fit:cover}
-.bar small{display:block;color:var(--muted);font-size:.72rem}
-.chat{padding:.85rem;display:flex;flex-direction:column;gap:.5rem;min-height:320px}
-.js .msg{animation-play-state:paused}
-.js .phone.play .msg{animation-play-state:running}
-.msg{max-width:86%;padding:.5rem .8rem;border-radius:14px;font-size:.9rem;line-height:1.4;opacity:0;transform:translateY(8px);animation:pop .4s forwards}
-.msg.in{background:var(--surface-2);border:1px solid var(--line);border-bottom-left-radius:5px;align-self:flex-start}
-.msg.out{background:var(--accent);color:var(--on-accent);border-bottom-right-radius:5px;align-self:flex-end}
-.msg i{display:block;font-style:normal;font-size:.66rem;opacity:.72;margin-top:.12rem;text-align:right}
-@keyframes pop{to{opacity:1;transform:none}}
-.cap{font-size:.8rem;color:var(--muted);text-align:center;margin-top:.9rem;padding-inline:1rem}
-
 /* work cards */
-.work-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1.1rem;align-items:stretch}
+.work-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:1.1rem;align-items:stretch}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s var(--ease),border-color .25s,box-shadow .25s}
-.card:hover{transform:translateY(-5px);border-color:var(--accent);box-shadow:0 18px 40px -22px rgba(255,122,26,.55)}
-.card-media > img{transition:transform .5s var(--ease)}
-.card:hover .card-media > img{transform:scale(1.04)}
-.card--lead{grid-column:1/-1}
-@media(min-width:861px){
-  .card--lead{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
-  .card--lead .card-body{justify-content:center;padding:2rem 2.2rem}
-  .card--lead .card-body > p{font-size:1.05rem}
-  .card--lead .stack{margin-top:.8rem;padding-top:1rem}
-}
-.card-media{background:var(--surface-2);display:flex;align-items:center;justify-content:center;overflow:hidden}
-.card-media > img{width:100%;height:100%;object-fit:cover;object-position:top center}
-.card-media--img{height:clamp(200px,22vw,250px)}
-.card-media--shot{padding:1.2rem 1rem;background:radial-gradient(circle at 50% 0,rgba(255,122,26,.18),transparent 70%),var(--surface-2)}
-.card-media--shot > img{width:auto;height:auto;max-width:100%;max-height:340px;object-fit:contain;border-radius:14px;border:1px solid var(--line)}
-.card-media--duo{gap:1px;background:var(--line)}
-.card-media--duo > img{flex:1 1 0;min-width:0;height:clamp(180px,20vw,240px)}
-.card-body{padding:1.35rem 1.4rem 1.5rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.card:hover,.card:focus-within{transform:translateY(-5px);border-color:var(--accent);box-shadow:0 18px 40px -22px rgba(255,122,26,.55)}
+.card-media{position:relative;background:var(--surface-2);display:block;overflow:hidden;border-bottom:1px solid var(--line)}
+.card-media img{width:100%;height:100%;display:block;transition:transform .5s var(--ease)}
+.card:hover .card-media img{transform:scale(1.03)}
+.card-media--wide{aspect-ratio:16/10}
+.card-media--wide > img{object-fit:cover;object-position:top left}
+.card-media--tall{aspect-ratio:16/10;display:grid;place-items:center;padding:1rem;background:radial-gradient(circle at 50% 0,rgba(255,122,26,.14),transparent 70%),var(--surface-2)}
+.card-media--tall > img{width:auto;height:100%;object-fit:contain;border-radius:10px;border:1px solid var(--line);box-shadow:0 12px 30px -18px #000}
+.card > a.cover-link{display:block;text-decoration:none}
+.card-body{padding:1.3rem 1.4rem 1.4rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
 .card-head{display:flex;align-items:center;gap:.7rem}
-.card-logo{width:42px;height:42px;flex:0 0 auto;border-radius:10px;object-fit:cover;border:1px solid var(--line);background:var(--surface-2)}
+.card-logo{width:38px;height:38px;flex:0 0 auto;border-radius:9px;object-fit:cover;border:1px solid var(--line);background:var(--surface-2)}
+.card h3{font-size:clamp(1.12rem,2vw,1.32rem);font-weight:700;line-height:1.2;letter-spacing:-.015em}
+.card h3 a{text-decoration:none}
+.card p{color:var(--muted);font-size:.96rem}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem}
 .tag{align-self:flex-start;font-size:.7rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);background:var(--surface-2);border:1px solid var(--line);border-radius:999px;padding:.24rem .62rem}
-.card h3{font-size:clamp(1.15rem,2vw,1.4rem);font-weight:700;line-height:1.18;letter-spacing:-.015em}
-.card p{color:var(--muted);font-size:.97rem}
-.card .affil{font-size:.85rem;color:var(--muted);opacity:.9}
-.card--lead .card-body > p{max-width:70ch}
-.stack{margin-top:auto;padding-top:.9rem;border-top:1px solid var(--line);font-size:.83rem;color:var(--muted)}
+.status{font-size:.72rem;font-weight:600;border-radius:999px;padding:.22rem .6rem;border:1px solid;white-space:nowrap}
+.status::before{content:"";display:inline-block;width:.45em;height:.45em;border-radius:50%;margin-right:.4em;vertical-align:.05em;background:currentColor}
+.status[data-s="Working prototype"]{color:#8fd694;border-color:#2f5a34;background:#16301a}
+.status[data-s="In development"]{color:#f3c56b;border-color:#5a4520;background:#2a2113}
+.status[data-s="Completed"]{color:#8fd694;border-color:#2f5a34;background:#16301a}
+.status[data-s="Experimental"]{color:#c8b6f5;border-color:#443566;background:#221b33}
+.stack{margin-top:auto;padding-top:.85rem;border-top:1px solid var(--line);font-size:.83rem;color:var(--muted);line-height:1.45}
+.card-cta{display:inline-flex;align-items:center;gap:.4rem;margin-top:.2rem;font-weight:600;font-size:.92rem;color:var(--accent);text-decoration:none}
+.card-cta span{transition:transform .2s var(--ease)}
+.card-cta:hover span{transform:translateX(3px)}
 .work-note{margin-top:1.8rem;font-size:.88rem;color:var(--muted)}
-/* the closing card fills the tail of the grid instead of leaving a gap */
-.work-grid > .card:last-child{grid-column:1/-1}
-@media(min-width:601px){
-  .work-grid > .card:last-child{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);align-items:stretch}
-  .work-grid > .card:last-child .card-media{height:100%;min-height:220px;border-radius:0}
-  .work-grid > .card:last-child .card-media > img{height:100%;min-height:220px}
-  .work-grid > .card:last-child .card-body{padding:1.6rem 1.8rem}
-}
+.more-title{font-size:1.15rem;margin:3rem 0 1rem;font-weight:700}
+.more-list{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:.8rem}
+.more-list li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem}
+.more-list h4{display:flex;align-items:center;gap:.5rem;font:700 .98rem var(--display);margin-bottom:.3rem}
+.more-list .tag{font-size:.62rem;padding:.15rem .5rem}
+.more-list p{font-size:.88rem;color:var(--muted);margin:0}
+
+/* empty state when JS is off */
+.nojs{font-size:.95rem;color:var(--muted)}
 
 /* teaching */
 .teach{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(1.8rem,4vw,3rem);align-items:center}
@@ -223,8 +210,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem
     </figure>
     <div class="hero-copy">
       <h1 class="hero-name rise" style="--d:.15s">Daniel Nnadi</h1>
-      <p class="role rise" style="--d:.3s">AI Automation Engineer and Full-Stack Developer, Nigeria.</p>
-      <p class="pitch rise" style="--d:.42s">I build WhatsApp assistants, AI workflows and web apps that remove repetitive work.</p>
+      <p class="role rise" style="--d:.3s">AI Automation Engineer · Full-Stack Web Developer · Business Automation Developer</p>
+      <p class="pitch rise" style="--d:.42s">I build WhatsApp and Telegram bots, AI workflows and web apps that remove repetitive work. Everything below is real software — tested, and shown running, not mocked up.</p>
       <div class="cta rise" style="--d:.55s">
         <a class="btn solid" href="resume.html">View my resume</a>
         <a class="btn outline" href="#work">View my work</a>
@@ -253,109 +240,16 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem
 <section id="work">
   <div class="wrap">
     <h2>Selected work</h2>
-    <p class="lede">Personal and self-initiated builds across messaging automation, AI tooling and web interfaces.</p>
+    <p class="lede">Products I designed and built end to end. Open any project for the problem it solves, how it works, and screenshots of it running.</p>
 
-    <div class="work-grid">
-      <article class="card card--lead">
-        <div class="card-media card-media--phone">
-          <div class="phone" role="img" aria-label="Animated example of the Zilo PA WhatsApp assistant replying to a customer in Pidgin English">
-            <div class="screen">
-              <div class="bar"><img src="assets/zilo-logo.webp" alt=""><span>Zilo PA<small>online</small></span></div>
-              <div class="chat" aria-hidden="true">
-                <div class="msg in" style="animation-delay:.6s">How much be the 2-bedroom flat for Calabar?<i>9:41</i></div>
-                <div class="msg out" style="animation-delay:1.8s">Abeg give me one sec, I dey check am for you.<i>9:41</i></div>
-                <div class="msg out" style="animation-delay:3s">The place still dey available. You wan make I book inspection for Saturday?<i>9:41</i></div>
-                <div class="msg in" style="animation-delay:4.4s">Yes, 11am.<i>9:42</i></div>
-                <div class="msg out" style="animation-delay:5.4s">Done. I don tell the owner. He go confirm soon.<i>9:42</i></div>
-              </div>
-            </div>
-          </div>
-          <p class="cap">Illustrative conversation. Zilo PA replies in English or Pidgin.</p>
-        </div>
-        <div class="card-body">
-          <span class="tag">WhatsApp bot</span>
-          <div class="card-head">
-            <img class="card-logo" src="assets/zilo-logo.webp" alt="Zilo PA logo" width="42" height="42">
-            <h3>Zilo PA: a WhatsApp assistant that sounds like you</h3>
-          </div>
-          <p>Replies to your contacts in your tone, in English or Pidgin, and hands over to you when it should. A Telegram panel runs the assistant.</p>
-          <p class="stack">Node.js (Baileys), Python (FastAPI), Groq and other LLM providers with fallback, Telegram Bot API, SQLite</p>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-media card-media--shot"><img src="assets/channel-replicator.webp" alt="Channel Replicator control panel in Telegram showing status Running and buttons for Pause, Filters, Statistics, Broadcast, Settings, Admins, Test and Health" width="292" height="360" loading="lazy"></div>
-        <div class="card-body">
-          <span class="tag">Automation</span>
-          <h3>Channel replicator</h3>
-          <p>Copies new posts from a source channel to a destination channel, where the account has permission on both sides. A Telegram control panel handles pause and resume, blocked-phrase filters, statistics, broadcasts, admins and health checks.</p>
-          <p class="stack">Bot automation, message forwarding, permission checks</p>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-media card-media--img"><img src="assets/attendance.webp" alt="Face Attendance Pro detecting a face on a laptop webcam" loading="lazy" style="object-position:50% 74%"></div>
-        <div class="card-body">
-          <span class="tag">Computer vision</span>
-          <h3>Face Attendance Pro</h3>
-          <p>Recognises a person on a webcam and logs attendance with a timestamp, so nobody signs a paper register.</p>
-          <p class="stack">Computer vision, webcam capture, attendance log</p>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-media card-media--duo">
-          <img src="assets/prime.webp" alt="Prime Healthcare website redesign" loading="lazy">
-          <img src="assets/naijaroots.webp" alt="NaijaRoots Global food marketplace website design" loading="lazy">
-        </div>
-        <div class="card-body">
-          <span class="tag">Web design</span>
-          <h3>Website designs: Prime Healthcare and NaijaRoots</h3>
-          <p>Two responsive landing pages: a hospital group site with clear service paths, and a food marketplace with a warm, editorial feel.</p>
-          <p class="affil">The Prime Healthcare page is my redesign exercise and is not affiliated with the company.</p>
-          <p class="stack">Next.js, React, Tailwind CSS</p>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-body">
-          <span class="tag">Android app</span>
-          <h3>Zilo Music</h3>
-          <p>An offline Android music player with on-device scanning, a local library cache and a dark "Nocturne" design system.</p>
-          <p class="stack">Native Android, on-device media scanning, local library cache</p>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-body">
-          <span class="tag">Desktop app</span>
-          <h3>HouseFinder NG</h3>
-          <p>Collects Nigerian property listings, filters by budget and location, and scores how legitimate each one looks.</p>
-          <p class="stack">Listing collection, budget and location filters, legitimacy scoring</p>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-body">
-          <span class="tag">AI platform</span>
-          <h3>AI chatbot for schools</h3>
-          <p>Teachers upload lesson notes and set a tutor persona. Answers vary per student, so a copied answer is easy to spot.</p>
-          <p class="stack">LLM APIs, prompt design, switchable model providers</p>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-media card-media--img"><img src="assets/spotify.webp" alt="Music player interface design" loading="lazy" style="object-position:center"></div>
-        <div class="card-body">
-          <span class="tag">Interface design</span>
-          <h3>Music player UI</h3>
-          <p>A glassy desktop music-player interface, built to practise layered layouts and playback controls.</p>
-          <p class="stack">UI layout, layered surfaces, playback controls</p>
-        </div>
-      </article>
+    <div class="work-grid" id="workGrid">
+      <noscript><p class="nojs">Enable JavaScript to browse the project case studies, or <a href="resume.html">view the resume</a>.</p></noscript>
     </div>
 
-    <p class="work-note">Personal and self-initiated projects. Live demos and code walkthroughs on request.</p>
+    <h3 class="more-title">More builds</h3>
+    <ul class="more-list" id="moreList"></ul>
+
+    <p class="work-note">Personal and self-initiated projects. Each project page states its real status and what was verified — no placeholders.</p>
   </div>
 </section>
 
@@ -450,6 +344,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem
 </section>
 </main>
 <footer><div class="wrap"><span>© 2026 Daniel Nnadi</span><span>Nigeria · open to remote work</span></div></footer>
+<script src="assets/js/projects.js"></script>
 <script>
 (function(){
   var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -457,9 +352,38 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem
   var bar=document.getElementById('progress'),tick=false;
   function upd(){var h=document.documentElement.scrollHeight-innerHeight;bar.style.transform='scaleX('+(h>0?Math.min(scrollY/h,1):0)+')';tick=false}
   addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});upd();
-  if(reduce||!('IntersectionObserver' in window)){document.querySelectorAll('.phone').forEach(function(p){p.classList.add('play')});return}
+
+  // render project cards from assets/js/projects.js
+  var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]})};
+  var grid=document.getElementById('workGrid'),more=document.getElementById('moreList');
+  if(window.PROJECTS&&grid){
+    grid.innerHTML=window.PROJECTS.map(function(p){
+      var href='project.html?id='+encodeURIComponent(p.id);
+      var media=(p.id==='zilo-pa'||p.id==='lumen')
+        ? '<div class="card-media card-media--tall"><img src="'+p.cover+'" alt="'+esc(p.name)+' interface" loading="lazy" width="920" height="1130"></div>'
+        : '<div class="card-media card-media--wide"><img src="'+p.cover+'" alt="'+esc(p.name)+' interface" loading="lazy" width="1440" height="900"></div>';
+      var logo=p.logo?'<img class="card-logo" src="'+p.logo+'" alt="" width="38" height="38" loading="lazy">':'';
+      return '<article class="card">'
+        +'<a class="cover-link" href="'+href+'" tabindex="-1" aria-hidden="true">'+media+'</a>'
+        +'<div class="card-body">'
+        +'<div class="meta"><span class="tag">'+esc(p.tag)+'</span><span class="status" data-s="'+esc(p.status)+'">'+esc(p.status)+'</span></div>'
+        +'<div class="card-head">'+logo+'<h3><a href="'+href+'">'+esc(p.name)+'</a></h3></div>'
+        +'<p>'+esc(p.card)+'</p>'
+        +'<p class="stack">'+esc(p.shortStack)+'</p>'
+        +'<a class="card-cta" href="'+href+'">Read the case study <span aria-hidden="true">→</span></a>'
+        +'</div></article>';
+    }).join('');
+  }
+  if(window.SECONDARY_PROJECTS&&more){
+    more.innerHTML=window.SECONDARY_PROJECTS.map(function(s){
+      return '<li><h4>'+esc(s.name)+' <span class="tag">'+esc(s.tag)+'</span></h4><p>'+esc(s.blurb)+'</p></li>';
+    }).join('');
+  }
+
+  if(reduce||!('IntersectionObserver' in window))return;
+  if(!window.PROJECTS)return;
   // reveal on scroll, with a small stagger inside each group
-  var targets=document.querySelectorAll('section h2,.lede,.card,.svc-grid>div,.skills>div,.cert,.teach,.contact .cta,.work-note');
+  var targets=document.querySelectorAll('section h2,.lede,.card,.more-list>li,.svc-grid>div,.skills>div,.cert,.teach,.contact .cta,.work-note');
   var seen=new Map();
   targets.forEach(function(el){
     var par=el.parentElement,n=seen.get(par)||0;seen.set(par,n+1);
@@ -470,9 +394,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem
     setTimeout(function(){e.target.classList.remove('reveal','in');e.target.style.removeProperty('--d')},1400);
   })},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
   targets.forEach(function(el){io.observe(el)});
-  // start the chat when it is on screen
-  var po=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('play');po.unobserve(e.target)}})},{threshold:.4});
-  document.querySelectorAll('.phone').forEach(function(p){po.observe(p)});
 })();
 </script>
 </body>
