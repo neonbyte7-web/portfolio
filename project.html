@@ -166,9 +166,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem
   root.innerHTML=html;
 
   function statusNote(s){
+    if(s==='Completed')return 'Built and working end to end for its intended use. Where the code is not publicly hosted, a live walkthrough is available on request.';
     if(s==='Working prototype')return 'Runs end to end for its core flow and has been tested; not yet released to public users.';
     if(s==='In development')return 'Actively being built. Core parts work, but it is not presented as a finished product.';
-    if(s==='Completed')return 'Finished and stable for its intended use.';
     return 'An exploratory build; expect gaps.';
   }
 

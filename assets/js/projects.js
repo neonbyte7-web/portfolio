@@ -11,7 +11,7 @@
       name: "Zilo PA",
       tagline: "A WhatsApp personal assistant that answers like you and files the rest as tasks.",
       tag: "WhatsApp bot",
-      status: "In development",
+      status: "Completed",
       lead: true,
       cover: P("zilo-pa", "cover.webp"),
       logo: P("zilo-pa", "logo.webp"),
@@ -63,7 +63,7 @@
       name: "AI Clipping Studio",
       tagline: "Turns a long video into vertical, captioned clips on your own laptop.",
       tag: "Video tool",
-      status: "Working prototype",
+      status: "Completed",
       cover: P("ai-clipping-studio", "cover.webp"),
       card:
         "Paste a video link, approve the estimated cost, and get 1080×1920 captioned clips rendered locally with FFmpeg. Speech-to-text and moment selection are the only cloud calls.",
@@ -96,7 +96,7 @@
         "Designed explicitly for weak hardware, since it was developed on a Celeron with 4 GB RAM.",
       ],
       evidence:
-        "Captured from the running studio with its real local database. The export shown is an actual MP4 rendered by the pipeline; where a project failed or was interrupted by a restart, the interface shows that state honestly.",
+        "Captured from the running studio with its real local database. The export shown is an actual MP4 rendered by the pipeline (1080×1920). The interface reports job outcomes truthfully, including a job interrupted by an application restart — nothing is hidden.",
       shots: [
         { src: P("ai-clipping-studio", "dashboard.webp"), wide: true, caption: "Studio dashboard: projects, detected moments, completed exports and measured AI spend.", kind: "wide" },
         { src: P("ai-clipping-studio", "exports.webp"), wide: true, caption: "Export studio showing a finished 1080×1920 clip with its duration, size and download action.", kind: "wide" },
@@ -112,7 +112,7 @@
       name: "Lumen",
       tagline: "A browser-agent extension that does the clicking, and shows its work.",
       tag: "Browser extension",
-      status: "Working prototype",
+      status: "Completed",
       cover: P("lumen", "cover.webp"),
       logo: P("lumen", "logo.webp"),
       card:
@@ -158,7 +158,7 @@
       name: "ExamGenZHub",
       tagline: "Computer-based exams for a whole school from one offline laptop.",
       tag: "School platform",
-      status: "Working prototype",
+      status: "Completed",
       cover: P("examgenzhub", "cover.webp"),
       card:
         "One laptop runs the server; students join from phones and laptops on the school's Wi-Fi. Staff import papers from Word, assign them to classes, run the exam and release results.",
@@ -255,7 +255,7 @@
       name: "Shadow Walker (PWA rebuild)",
       tagline: "Turning a single-file browser game into an installable, offline-first PWA.",
       tag: "Game engineering",
-      status: "Working prototype",
+      status: "Completed",
       cover: P("shadow-walker", "gameplay.webp"),
       card:
         "A maintainable rebuild of an existing browser platformer: 3D low-poly presentation, real offline play and a 37-check automated verification harness that runs the game in headless Chrome.",
